@@ -1,0 +1,6 @@
+{
+  "name": "Skyweb — 3D City Swing",
+  "description": "Mobile-first 3D web-swinging game set across a massive sunlit city with realistic pendulum physics, wall-running, web-zips, and aerial sky rings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

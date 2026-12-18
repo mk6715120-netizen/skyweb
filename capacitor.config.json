@@ -1,0 +1,13 @@
+{
+  "appId": "com.skyweb.cityswing",
+  "appName": "Skyweb",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#020617",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
